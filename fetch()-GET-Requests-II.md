@@ -99,13 +99,13 @@ Feel free to refer to the fetch() GET diagram at any point while completing this
 # **CODE**
 
 
-fetch('https://api-to-call.com/endpoint').then(response => {
-  if (response.ok) {
-    return response.json();
-  }
-  throw new Error('Request failed!');
-}, networkError => {
-  console.log(networkError.message);
-}).then(jsonResponse => {
-  return jsonResponse;
-});
+1. fetch('https://api-to-call.com/endpoint').then(response => {
+1.   if (response.ok) {
+1.     return response.json();
+1.   }
+1.   throw new Error('Request failed!');
+1. }, networkError => {
+1.   console.log(networkError.message);
+1. }).then(jsonResponse => {
+1.   return jsonResponse;
+1. });
